@@ -11,10 +11,9 @@ const Navbar = () => {
             <li><a href="">About</a></li>
             <li><a href="">Contact</a></li>
         </ul>
-        <button className=''>
+        <a href='https://github.com/shivanshsrivastava282/PassOG' className=''>
           <img src="icons/github.png" height={32} width={32} className='invert ' alt="" />
-         
-        </button>
+        </a>
 
     </nav>
   )
