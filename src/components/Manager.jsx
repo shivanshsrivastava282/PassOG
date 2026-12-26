@@ -174,7 +174,7 @@ const Manager = () => {
                   <td className='py-2 '><div className='flex justify-center items-center'><span>{item.username}</span><span onClick={() => { copyText(item.username) }} className="">
                     <lord-icon style={{ "paddingTop": "4px", "paddingLeft": "3px" }} src="https://cdn.lordicon.com/iykgtsbt.json" trigger="hover"></lord-icon>
                   </span></div></td>
-                  <td className='py-2 '><div className='flex justify-center items-center'><span>{item.password}</span><span onClick={() => { copyText(item.password) }} className="">
+                  <td className='py-2 '><div className='flex justify-center items-center'><span>{"*".repeat(item.password.length)}</span><span onClick={() => { copyText(item.password) }} className="">
                     <lord-icon style={{ "paddingTop": "4px", "paddingLeft": "3px" }} src="https://cdn.lordicon.com/iykgtsbt.json" trigger="hover"></lord-icon>
                   </span></div></td>
                   <td><span onClick={()=>{editPassword(item.id)}} className="material-symbols-outlined cursor-pointer mx-1">
