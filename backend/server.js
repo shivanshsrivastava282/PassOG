@@ -4,6 +4,7 @@ const port = 3000;
 const { MongoClient } = require('mongodb');
 const dotenv=require("dotenv")
 const bodyparser=require("body-parser")
+const cors=require("cors")
 
 
 dotenv.config()
@@ -15,6 +16,7 @@ const client = new MongoClient(url);
 // Database Name
 const dbName = 'passog';
 app.use(bodyparser.json())
+app.use(cors())
 
 client.connect()
 
